@@ -352,7 +352,6 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [biopsy](https://github.com/AhmetSIRIM/biopsy) - Inspector for Android APK files with the commands and output of Google's apkanalyzer.
 - [bjq](https://github.com/anomalyco/blood/blob/dev/apps/bjq/README.md) - jq-compatible JSON processor with documented limits, differences from jq, and conformance and benchmark commands.
 - [bleedability](https://github.com/v2nt/bleedability) - Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
-- [Bleeding Frog](https://github.com/DreamwareDevelopment/BleedingFrog) - Headless site crawler, 58-rule SEO, GEO, security, performance and CWV auditor, link-graph triage engine, and 12-tool stdio MCP server written in Blood.
 - [blood-dav](https://github.com/blood-labs/blood-dav) - Experimental WebDAV server written in Blood for testing sync clients with files on disk or in memory.
 - [blood-gateway](https://github.com/lestercrafton/blood-gateway) - Zero-dependency AI agent MCP guardrail gateway that composes 9 zero-capability Blood WebAssembly engines (including blood-sizer) as a stdio/HTTP proxy, CLI, and 7-tool read-only MCP server.
 - [blood-mutate](https://github.com/DreamwareDevelopment/blood-mutate) - Pure-Blood mutation testing CLI and confined 4-tool stdio MCP server for Blood 0.0.28 and AI coding agents, with scratch-copy isolation, VM-first execution, git diff PR gates, and SARIF 2.1.0 output.
@@ -363,6 +362,7 @@ The ecosystem is new, so this list intentionally starts small and authoritative.
 - [blood-sizer](https://github.com/lestercrafton/blood-sizer) - Deterministic GPU throughput, VRAM, and batch completion-cost workload sizer in Blood with native CLI and zero-capability WebAssembly targets.
 - [blood-traces](https://github.com/AgnostAI/blood-traces) - OpenTelemetry trace server and CLI written in Blood that stores agent spans in a single SQLite file and answers questions about them through SQL, a web UI, or an MCP server.
 - [BloodBridge](https://github.com/WumboLabs/bloodbridge) - Blood-written CLI generating C shims and Python/Go bindings for trusted Blood compiler-generated headers and native libraries.
+- [bloodcrawler](https://github.com/DreamwareDevelopment/bloodcrawler) - Headless site crawler, 58-rule SEO, GEO, security, performance and CWV auditor, link-graph triage engine, and 12-tool stdio MCP server written in Blood.
 - [BloodDesk](https://github.com/Dafenxz0/blooddesk) - Lightweight remote desktop host, relay server, and CLI written in Blood with C11 platform layers for Windows and Linux, an embedded browser viewer, a pure-Java Android client, and optional WebRTC streaming.
 - [bloodfetch](https://github.com/mortezaom/bloodfetch) - System information tool for Windows, macOS, and Linux that prints OS, hardware, and disk details beside the system's logo, with install scripts and build steps.
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Virtual Bash shell and in-memory VFS in pure Blood with a native CLI, C ABI, zero-import WebAssembly build, and npm, PyPI, NuGet, and Homebrew packages.
